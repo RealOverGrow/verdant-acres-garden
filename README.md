@@ -1,8 +1,8 @@
 # Verdant Acres — a gardening game
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7ec850)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![bounty](https://img.shields.io/badge/bounty-%24100%20USDC-ffd94d)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/RealOverGrow/verdant-acres-garden/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/RealOverGrow/verdant-acres-garden/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A browser gardening game built for make.fun's **"Make the best gardening game"**
 bounty (`best-gardening-game-20261201-2200`, $100 in USDC, top 50 share).
